@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>이승현 (Henry Lee), 로봇·AI 사업개발</title>
+<meta name="description" content="베트남 제조 현장에서 시작해 지금은 Rikkeisoft에서 로봇·AI 한국 사업개발을 총괄하는 이승현의 포트폴리오입니다.">
+<meta name="theme-color" content="#0c0d0e">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#projects">본문으로 건너뛰기</a>
+
+<header class="bar" id="bar">
+  <a class="bar-name" href="#top">이승현</a>
+  <nav aria-label="주요 메뉴">
+    <a href="#projects">프로젝트</a>
+    <a href="#sales">성과</a>
+    <a href="#career">경력</a>
+    <a href="#agents">AI 에이전트</a>
+    <a href="#contact">연락</a>
+  </nav>
+</header>
+
+<main id="top">
+
+<section class="film scene is-live" id="film" aria-label="제조 현장에서 로봇까지">
+  <div class="film-stage scene-stage">
+    <img class="film-poster" src="img/hero.webp" width="1664" height="928" alt="새벽 공장에서 오토바이 가죽 장갑 한 짝을 싣고 서 있는 자율주행 로봇" fetchpriority="high">
+    <canvas class="film-canvas" aria-hidden="true"></canvas>
+    <div class="film-scrim" aria-hidden="true"></div>
+    <p class="corner corner-a" aria-hidden="true">Henry</p>
+    <p class="corner corner-b" aria-hidden="true">Lee</p>
+    <div class="beats">
+      <div class="beat is-on" data-beat="0">
+        <h1>제조 현장을 아는<br>로봇·AI 사업개발</h1>
+        <p>이승현입니다. 베트남 장갑 공장에서 공정을 바꾸던 사람이 지금은 Rikkeisoft의 한국 사업개발을 총괄합니다.</p>
+        <p class="acts"><a class="btn" href="#contact">면접 제안하기</a></p>
+      </div>
+      <div class="beat" data-beat="1">
+        <h2>베트남 공장에서 4년</h2>
+        <p>2017년부터 현진스포텍 베트남 생산법인에 주재했습니다. 오토바이 가죽 장갑의 공정을 분석하고 레이저 커팅과 자동화 설비를 들였습니다.</p>
+      </div>
+      <div class="beat" data-beat="2">
+        <h2>장갑 다음은 로봇</h2>
+        <p>2024년 Rikkeisoft 한국지사 설립에 합류했습니다. 로봇이 현장에서 무엇을 집고 어디서 멈추는지, 공장에서 본 눈으로 고객과 이야기합니다.</p>
+      </div>
+      <div class="beat" data-beat="3">
+        <h2>수주한 일 15건</h2>
+        <p>AMR 관제부터 AI, ERP까지 직접 수주한 프로젝트입니다. 아래 공장 지도에서 로봇을 보내 하나씩 열어 보세요.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="floor" id="projects">
+  <div class="wrap floor-head">
+    <h2 data-r>로봇을 보내 프로젝트 열기</h2>
+    <p data-r>도크를 누르면 로봇이 라이다로 길을 읽으며 찾아갑니다. 고객사 이름은 공개하지 않습니다.</p>
+  </div>
+  <div class="map" id="map">
+    <canvas aria-hidden="true"></canvas>
+    <ul class="docks" id="docks"></ul>
+  </div>
+  <div class="wrap job" id="job" aria-live="polite"></div>
+  <noscript><p class="wrap">수주 프로젝트 15건: 콜센터 SAP 연동, RPA 업무 자동화, 게임형 AI 챗봇, 상권분석 AI, FX 결제 시스템, 인사관리 솔루션, 노무·안전 플랫폼, 풍력발전 입지분석, AMR 관제·클라우드 QA, IoT 앱 메인터넌스, AI 작업지시서, WMS 구축, 약물관리 시스템, APM, 여행 ERP 자동화.</p></noscript>
+</section>
+
+<section class="dots" id="sales">
+  <div class="dots-stage">
+    <div class="wrap dots-grid">
+      <div class="dots-copy">
+        <h2>1,093번 연락해<br>15건을 수주</h2>
+        <p>점 하나가 연락 한 번입니다. 2024년 12월부터 2026년 7월까지의 세일즈 기록을 그대로 세었습니다.</p>
+        <dl id="funnel">
+          <div class="is-on"><dt>연락</dt><dd>1,093</dd></div>
+          <div><dt>미팅</dt><dd>173</dd></div>
+          <div><dt>제안</dt><dd>92</dd></div>
+          <div><dt>수주</dt><dd>15</dd></div>
+        </dl>
+      </div>
+      <canvas id="dotfield" role="img" aria-label="연락 1,093건이 미팅 173건, 제안 92건, 수주 15건으로 줄어드는 점 그림"></canvas>
+    </div>
+  </div>
+</section>
+
+<section class="career" id="career">
+  <div class="wrap">
+    <h2 class="career-title" data-r>현장, 영업, 그리고 로봇</h2>
+    <div class="career-grid">
+      <div class="career-pic" aria-hidden="true">
+        <img class="is-on" src="img/rikkei.webp" width="896" height="628" alt="" loading="lazy">
+        <img src="img/hq.webp" width="773" height="339" alt="" loading="lazy">
+        <img src="img/line.webp" width="896" height="504" alt="" loading="lazy">
+        <img src="img/gybm.webp" width="1182" height="611" alt="" loading="lazy">
+      </div>
+      <ol class="jobs">
+        <li class="is-on">
+          <img src="img/rikkei.webp" width="896" height="628" alt="Rikkeisoft 사무실에서 동료들과 함께" loading="lazy">
+          <h3>Rikkeisoft 한국 사업개발 총괄</h3>
+          <p class="when">2024.12부터 재직 중, 서울과 하노이</p>
+          <p>베트남 IT 서비스 기업의 한국지사 설립 멤버로 시장 진입 전략부터 수주, 딜리버리 관리까지 맡고 있습니다.</p>
+          <ul>
+            <li>한국 고객사 10곳과 거래를 열었습니다. 대기업 2곳과 중견기업 4곳이 포함됩니다.</li>
+            <li>입사 1년 4개월 만에 총괄로 승진했습니다. 한국인으로는 처음입니다.</li>
+            <li>World IT Show 부스를 2025년과 2026년 연속으로 직접 기획해 열었습니다.</li>
+            <li>일본·국내 기업의 AMR 공장 프로젝트와 로봇 관제 클라우드 QA를 진행했습니다.</li>
+          </ul>
+        </li>
+        <li>
+          <img src="img/hq.webp" width="773" height="339" alt="해 질 무렵의 현진스포텍 본사" loading="lazy">
+          <h3>현진스포텍 해외영업</h3>
+          <p class="when">2021.05부터 2024.05까지, 서울 본사</p>
+          <p>이탈리아 모터사이클 브랜드 Alpinestars의 키 어카운트 매니저로 오더부터 원가, 생산, 선적, 클레임까지 관리했습니다.</p>
+          <ul>
+            <li>담당 계정 매출이 약 50억 원에서 약 80억 원으로 늘어 2022년 수주 신장상을 받았습니다.</li>
+            <li>다른 공장에서 만들던 약 10억 원 규모의 물량을 자사로 옮겨 왔습니다.</li>
+            <li>EICMA와 AIMExpo 전시회에서 새 거래처를 찾았습니다.</li>
+          </ul>
+        </li>
+        <li>
+          <img src="img/line.webp" width="896" height="504" alt="현진스포텍 베트남 생산법인의 가공 설비 라인" loading="lazy">
+          <h3>현진스포텍 제품개발 파트장</h3>
+          <p class="when">2017.04부터 2021.04까지, 베트남 주재</p>
+          <p>공장 4곳, 1만 명 규모의 생산법인에서 선행개발과 공정 분석을 맡아 본사와 현지를 이었습니다.</p>
+          <ul>
+            <li>패턴 설계, 금형, 인쇄, 레이저 커팅 공정을 고치고 자동화 설비를 들였습니다.</li>
+            <li>개발 리드타임과 사고를 줄이고 품질 기준을 세웠습니다.</li>
+          </ul>
+        </li>
+        <li>
+          <img src="img/gybm.webp" width="1182" height="611" alt="하노이 연수 시절 이름표를 들고 찍은 사진" loading="lazy">
+          <h3>대우세계경영연구회 GYBM 연수</h3>
+          <p class="when">2015.08부터 2016.06까지, 하노이</p>
+          <p>베트남어와 현지 비즈니스 실무를 배웠습니다. 이때 만난 동문 네트워크가 지금도 영업의 바탕입니다.</p>
+        </li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="agents" id="agents">
+  <div class="agents-stage">
+    <img class="agents-bg" src="img/aisle.webp" width="1664" height="928" alt="" loading="lazy">
+    <h2>직접 만들어 쓰는 AI 에이전트</h2>
+    <ul class="track" id="track">
+      <li><img src="img/agent-1-dark.webp" width="880" height="480" alt="기업 분석 에이전트 화면 예시" loading="lazy"><div><h3>기업 분석</h3><p>웹, 뉴스, 공시, 채용공고를 모아 분석하고 정보가 모자라면 스스로 다시 찾습니다. 미팅 전에 제안할 지점을 준비합니다.</p></div></li>
+      <li><img src="img/agent-2-dark.webp" width="880" height="480" alt="RFP 생성 에이전트 화면 예시" loading="lazy"><div><h3>RFP 생성</h3><p>고객의 요구를 기능, 비기능, 제약으로 나누고 빠진 항목은 되물어 제안요청서로 정리합니다.</p></div></li>
+      <li><img src="img/agent-3-dark.webp" width="880" height="480" alt="제안서 생성 에이전트 화면 예시" loading="lazy"><div><h3>제안서 작성</h3><p>RFP와 핵심 메시지를 넣으면 회사 브랜드 가이드에 맞춘 슬라이드 초안을 만듭니다.</p></div></li>
+      <li><img src="img/agent-4-dark.webp" width="880" height="480" alt="일일 업무보고 에이전트 화면 예시" loading="lazy"><div><h3>일일 업무보고</h3><p>Teams 대화를 읽어 결정, 이슈, 할 일로 나누고 하루 보고를 써 둡니다.</p></div></li>
+      <li><img src="img/agent-5-dark.webp" width="880" height="480" alt="경쟁사 온도체크 에이전트 화면 예시" loading="lazy"><div><h3>경쟁사 온도체크</h3><p>매일 아침 8시에 채용, 투자, 수주, 인사 소식을 모아 주목할 신호만 보냅니다.</p></div></li>
+    </ul>
+    <p class="agents-note">화면 속 수치는 예시 데이터입니다.</p>
+  </div>
+</section>
+
+<section class="profile" id="profile">
+  <div class="wrap profile-grid">
+    <figure data-r><img src="img/portrait.webp" width="703" height="1056" alt="의자에 앉은 이승현의 흑백 스튜디오 사진" loading="lazy"></figure>
+    <div class="profile-body">
+      <h2 data-r>한국어, 베트남어, 영어로 일합니다</h2>
+      <p class="lead" data-r>베트남에서 약 6년을 살았습니다. 베트남 본사와는 통역 없이 베트남어로 회의하고 보고합니다.</p>
+      <div class="facts">
+        <div data-r><h3>언어와 자격</h3>
+          <ul><li>한국어 모국어</li><li>베트남어 C급, 2020</li><li>TOEIC 880, 2025</li><li>Google AI Professional</li><li>도시계획기사, 2012</li></ul></div>
+        <div data-r><h3>교육</h3>
+          <ul><li>가천대학교 도시계획학 학사</li><li>GYBM 하노이 현지 연수</li><li>MBC PLUS AI Media Craft, 1,008시간</li><li>스파르타코딩클럽 웹개발, 320시간</li></ul></div>
+        <div data-r><h3>네트워크</h3>
+          <ul><li>GYBM 동문 약 1,400명</li><li>LinkedIn 1촌 약 2,000명</li><li>하노이과학기술대 출신 기술 인력</li><li>베트남 진출 한국·일본 기업 경영진</li></ul></div>
+        <div data-r><h3>앞으로</h3>
+          <ul><li>제조기업을 위한 로봇 컨설턴트</li><li>조지아공대 온라인 석사 로보틱스, 2028년 진학 목표</li></ul></div>
+      </div>
+      <div class="snaps">
+        <img data-r src="img/amr.webp" width="911" height="504" alt="Rikkei AI가 스미토모 공장의 공식 AI 로봇 공급사가 되었음을 알리는 이미지" loading="lazy">
+        <img data-r src="img/expo.webp" width="702" height="702" alt="World IT Show Rikkeisoft 부스에서 동료들과 함께" loading="lazy">
+        <img data-r src="img/appoint.webp" width="702" height="527" alt="하노이 본사 임명식에서 임명장을 받은 모습" loading="lazy">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <img class="contact-bg" src="img/dawn.webp" width="1664" height="928" alt="열린 도크 문 앞에서 새벽 들판을 바라보는 자율주행 로봇" loading="lazy">
+  <canvas class="contact-film" aria-hidden="true"></canvas>
+  <div class="contact-in">
+    <div class="contact-top">
+      <h2 data-r>로봇이 들어갈 현장을 압니다</h2>
+      <p data-r>로봇·AI 사업개발 자리라면 편하게 연락 주세요. 이력서와 자세한 수주 자료를 보내 드리겠습니다.</p>
+      <p class="acts" data-r><a class="btn" href="mailto:sfsilver01@gmail.com?subject=%EB%A9%B4%EC%A0%91%20%EC%A0%9C%EC%95%88&body=%EC%95%88%EB%85%95%ED%95%98%EC%84%B8%EC%9A%94%2C%20%EC%9D%B4%EC%8A%B9%ED%98%84%20%EB%8B%98.%0A%0A%ED%9A%8C%EC%82%AC%3A%0A%ED%8F%AC%EC%A7%80%EC%85%98%3A%0A">이메일 쓰기</a></p>
+    </div>
+    <div class="contact-foot">
+      <a class="mail" href="mailto:sfsilver01@gmail.com">sfsilver01@gmail.com</a>
+      <p class="foot"><a href="tel:+821022062536">010-2206-2536</a><a href="https://www.linkedin.com/in/henry-binh" target="_blank" rel="noopener">LinkedIn</a><span>서울 <time data-tz="Asia/Seoul"></time></span><span>하노이 <time data-tz="Asia/Ho_Chi_Minh"></time></span><span class="made">공장과 로봇 장면은 AI로 만든 이미지입니다.</span></p>
+    </div>
+  </div>
+</section>
+</main>
+<script src="film/manifest.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

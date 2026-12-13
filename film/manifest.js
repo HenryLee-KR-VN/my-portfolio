@@ -1,0 +1,1 @@
+window.FILM=[{"id": "a", "n": 41, "focus": 0.62, "focusPhone": 0.7, "zoom": 0.14}, {"id": "b", "n": 41, "focus": 0.5, "focusPhone": 0.5, "zoom": 0.06}, {"id": "c", "n": 29, "focus": 0.55, "focusPhone": 0.58, "zoom": 0.04}, {"id": "d", "n": 61, "focus": 0.5, "focusPhone": 0.5, "zoom": 0.02}];

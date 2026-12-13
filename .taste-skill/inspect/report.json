@@ -1,0 +1,3596 @@
+{
+ "url": "C:/Users/Henry Lee/Desktop/# Henry Vietnam 포트폴리오/cinematic/index.html",
+ "at": "2026-12-13T03:19:48.696Z",
+ "allow": [],
+ "viewports": [
+  {
+   "width": 1440,
+   "height": 900,
+   "load": "load",
+   "screens": 12,
+   "filled": [
+    1,
+    0.61,
+    0.71,
+    0.61,
+    0.69,
+    0.91,
+    0.79,
+    0.59,
+    0.53,
+    0.74,
+    0.57,
+    0.28
+   ],
+   "motion": {
+    "elements": 130,
+    "css": 7,
+    "transitions": 123,
+    "scripted": 0,
+    "videos": 1,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "page": {
+     "height": 14943,
+     "screens": 16.6,
+     "words": 2051,
+     "img": 15,
+     "video": 1,
+     "canvas": 1,
+     "svg": 2,
+     "sections": 13,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 6,
+     "uiAbuse": false,
+     "realPictures": 12,
+     "videoCount": 1,
+     "uiPictures": 6,
+     "pictureSamples": [
+      "opening.webp",
+      "face.webp",
+      "brief-minister.webp",
+      "brief-group.webp",
+      "appoint.webp",
+      "rikkei.webp",
+      "hall.webp",
+      "gybm.webp"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "현장의 고민을 듣고 AI로 함께 풉니다",
+     "words": 6,
+     "chars": 21,
+     "lines": 2,
+     "size": 111.7,
+     "vw": 7.8,
+     "font": "Pretendard Variable",
+     "weight": 700,
+     "tracking": -0.045,
+     "leading": 0.98,
+     "upper": true,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.9,
+     "top": 309,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "현장의 고민을 듣고 AI로 함께 풉니다",
+     "words": 6,
+     "lines": 2,
+     "size": 111.7,
+     "font": "Pretendard Variable"
+    },
+    "headings": [
+     {
+      "text": "사업 개발",
+      "words": 2,
+      "chars": 5,
+      "lines": 1,
+      "size": 29.6,
+      "vw": 2.1,
+      "font": "Pretendard Variable",
+      "weight": 600,
+      "tracking": 0.02,
+      "leading": 1.6,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.08,
+      "top": 0,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "현장의 고민을 듣고 AI로 함께 풉니다",
+      "words": 6,
+      "chars": 21,
+      "lines": 2,
+      "size": 111.7,
+      "vw": 7.8,
+      "font": "Pretendard Variable",
+      "weight": 700,
+      "tracking": -0.045,
+      "leading": 0.98,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 309,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "사업 기획",
+      "words": 2,
+      "chars": 5,
+      "lines": 1,
+      "size": 29.6,
+      "vw": 2.1,
+      "font": "Pretendard Variable",
+      "weight": 600,
+      "tracking": 0.02,
+      "leading": 1.6,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.08,
+      "top": 774,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "베트남과 동남아 시장을 잇는 사업개발 전문가를 꿈꿉니다",
+      "words": 7,
+      "chars": 30,
+      "lines": 2,
+      "size": 52.5,
+      "vw": 3.6,
+      "font": "Pretendard Variable",
+      "weight": 700,
+      "tracking": -0.04,
+      "leading": 1.14,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.44,
+      "top": 1044,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "베트남 장관님께 한국 시장을 브리핑했습니다",
+      "words": 5,
+      "chars": 23,
+      "lines": 2,
+      "size": 29,
+      "vw": 2,
+      "font": "Pretendard Variable",
+      "weight": 650,
+      "tracking": -0.035,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.28,
+      "top": 1512,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "현장과 AI를 함께 다룹니다",
+      "words": 4,
+      "chars": 15,
+      "lines": 1,
+      "size": 52.5,
+      "vw": 3.6,
+      "font": "Pretendard Variable",
+      "weight": 700,
+      "tracking": -0.04,
+      "leading": 1.14,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.44,
+      "top": 3628,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "이승현",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 33.4,
+      "vw": 2.3,
+      "font": "Pretendard Variable",
+      "weight": 700,
+      "tracking": -0.04,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.12,
+      "top": 5343,
+      "tag": "h4",
+      "kind": "heading"
+     },
+     {
+      "text": "제품이 되는 전 공정을 압니다",
+      "words": 5,
+      "chars": 16,
+      "lines": 1,
+      "size": 52.5,
+      "vw": 3.6,
+      "font": "Pretendard Variable",
+      "weight": 700,
+      "tracking": -0.04,
+      "leading": 1.14,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.44,
+      "top": 6568,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "AI 서비스를 계약까지 잇습니다",
+      "words": 4,
+      "chars": 17,
+      "lines": 1,
+      "size": 52.5,
+      "vw": 3.6,
+      "font": "Pretendard Variable",
+      "weight": 700,
+      "tracking": -0.04,
+      "leading": 1.14,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.44,
+      "top": 7509,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "글로벌 제약회사",
+      "words": 2,
+      "chars": 8,
+      "lines": 1,
+      "size": 36,
+      "vw": 2.5,
+      "font": "Pretendard Variable",
+      "weight": 700,
+      "tracking": -0.045,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.24,
+      "top": 7654,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "국내 대기업 로봇계열사",
+      "words": 3,
+      "chars": 12,
+      "lines": 1,
+      "size": 36,
+      "vw": 2.5,
+      "font": "Pretendard Variable",
+      "weight": 700,
+      "tracking": -0.045,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.24,
+      "top": 7654,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "AI 에이전트를 직접 만들어 씁니다",
+      "words": 5,
+      "chars": 19,
+      "lines": 2,
+      "size": 52.5,
+      "vw": 3.6,
+      "font": "Pretendard Variable",
+      "weight": 700,
+      "tracking": -0.04,
+      "leading": 1.14,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.44,
+      "top": 8638,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "82%",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 28.4,
+      "vw": 2,
+      "font": "Pretendard Variable",
+      "weight": 700,
+      "tracking": -0.04,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.09,
+      "top": 8905,
+      "tag": "span",
+      "kind": "statement"
+     },
+     {
+      "text": "발로 찾은 전시와 세미나",
+      "words": 4,
+      "chars": 13,
+      "lines": 1,
+      "size": 52.5,
+      "vw": 3.6,
+      "font": "Pretendard Variable",
+      "weight": 700,
+      "tracking": -0.04,
+      "leading": 1.14,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.44,
+      "top": 9692,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "PI부터 수주까지 사업 기회를 만들었습니다",
+      "words": 5,
+      "chars": 23,
+      "lines": 2,
+      "size": 52.5,
+      "vw": 3.6,
+      "font": "Pretendard Variable",
+      "weight": 700,
+      "tracking": -0.04,
+      "leading": 1.14,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.44,
+      "top": 11453,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "로봇을 직접 움직이며 배웠습니다",
+      "words": 4,
+      "chars": 17,
+      "lines": 2,
+      "size": 52.5,
+      "vw": 3.6,
+      "font": "Pretendard Variable",
+      "weight": 700,
+      "tracking": -0.04,
+      "leading": 1.14,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.44,
+      "top": 13146,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "커피 한잔하며 이야기 나누고 싶습니다",
+      "words": 5,
+      "chars": 20,
+      "lines": 2,
+      "size": 52.5,
+      "vw": 3.6,
+      "font": "Pretendard Variable",
+      "weight": 700,
+      "tracking": -0.04,
+      "leading": 1.14,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.43,
+      "top": 14147,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "sfsilver01@gmail.com",
+      "words": 1,
+      "chars": 20,
+      "lines": 1,
+      "size": 84.9,
+      "vw": 5.9,
+      "font": "Archivo",
+      "weight": 800,
+      "tracking": -0.01,
+      "leading": 0.9,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.43,
+      "top": 14534,
+      "tag": "a",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 18,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 5,
+     "centered": 0,
+     "medianWords": 4,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Pretendard Variable",
+       "share": 1,
+       "mono": false
+      },
+      {
+       "family": "Archivo",
+       "share": 0,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      22,
+      24,
+      29,
+      30,
+      33,
+      36,
+      53,
+      85,
+      112
+     ],
+     "sizeCount": 14,
+     "notLoaded": [],
+     "body": {
+      "font": "Pretendard Variable",
+      "size": 17,
+      "leading": 1.6,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 17.6
+     },
+     "measureChars": 53,
+     "max": {
+      "size": 111.7,
+      "vw": 7.8,
+      "font": "Pretendard Variable",
+      "text": "현장의 고민을 듣고AI로 함께 풉니다"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0.18,
+     "centerShare": 0.01,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#0c0d0e",
+     "bodyBgHsl": {
+      "h": 210,
+      "s": 0.08,
+      "l": 0.05
+     },
+     "dark": true,
+     "sectionBgs": [
+      {
+       "color": "#03060a",
+       "top": 0,
+       "hsl": {
+        "h": 214,
+        "s": 0.54,
+        "l": 0.03
+       }
+      },
+      {
+       "color": "#101213",
+       "top": 4571,
+       "hsl": {
+        "h": 200,
+        "s": 0.09,
+        "l": 0.07
+       }
+      },
+      {
+       "color": "#0c0d0e",
+       "top": 13323,
+       "hsl": {
+        "h": 210,
+        "s": 0.08,
+        "l": 0.05
+       }
+      },
+      {
+       "color": "#191b1c",
+       "top": 14043,
+       "hsl": {
+        "h": 200,
+        "s": 0.06,
+        "l": 0.1
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#f2f4f4",
+       "share": 0.64
+      },
+      {
+       "color": "#a3a9ab",
+       "share": 0.27
+      },
+      {
+       "color": "#9aa2a5",
+       "share": 0.02
+      },
+      {
+       "color": "#cfd4d5",
+       "share": 0.01
+      },
+      {
+       "color": "#e6ecef",
+       "share": 0.01
+      }
+     ],
+     "button": {
+      "bg": "#ff5a2a",
+      "hsl": {
+       "h": 14,
+       "s": 1,
+       "l": 0.58
+      },
+      "fg": "#f2f4f4"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 10,
+     "inHero": 4,
+     "radius": 0,
+     "height": 44,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "본문으로 건너뛰기",
+      "프로필 보기",
+      "소개",
+      "커피챗 제안하기"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 6,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 6,
+     "boxRadius": 8,
+     "squareMedia": 13,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 4,
+       "iconTopped": false,
+       "rounded": false,
+       "top": 2973
+      },
+      {
+       "count": 6,
+       "iconTopped": false,
+       "rounded": false,
+       "top": 3745
+      },
+      {
+       "count": 4,
+       "iconTopped": false,
+       "rounded": false,
+       "top": 5428
+      },
+      {
+       "count": 3,
+       "iconTopped": false,
+       "rounded": false,
+       "top": 5818
+      },
+      {
+       "count": 3,
+       "iconTopped": false,
+       "rounded": false,
+       "top": 7243
+      }
+     ]
+    },
+    "heroMedia": [
+     {
+      "type": "img",
+      "ratio": 1
+     },
+     {
+      "type": "video",
+      "ratio": 1
+     }
+    ],
+    "nav": {
+     "links": 1,
+     "fixed": true,
+     "height": 900,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "archivo",
+     "pretendard variable"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "pageH": 14943,
+    "margins": {
+     "left": 277,
+     "right": 37
+    },
+    "sections": [
+     {
+      "sel": "section#top.opening.play",
+      "tag": "section",
+      "top": 0,
+      "height": 900,
+      "words": 8,
+      "media": 2,
+      "middle": 599,
+      "heading": null,
+      "left": 37,
+      "right": 37,
+      "textLeft": 37,
+      "textRight": 55,
+      "fullBleed": true,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "div.meet",
+      "tag": "div",
+      "top": 1221,
+      "height": 487,
+      "words": 24,
+      "media": 2,
+      "middle": 12,
+      "heading": {
+       "text": "베트남 장관님께 한국 시장을 브리핑했습니다",
+       "size": 29,
+       "tag": "h3"
+      },
+      "left": 277,
+      "right": 37,
+      "textLeft": 970,
+      "textRight": 83,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div.gallery",
+      "tag": "div",
+      "top": 2017,
+      "height": 838,
+      "words": 36,
+      "media": 4,
+      "middle": 12,
+      "heading": null,
+      "left": 277,
+      "right": 37,
+      "textLeft": 277,
+      "textRight": 206,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div.path",
+      "tag": "div",
+      "top": 2927,
+      "height": 557,
+      "words": 119,
+      "media": 0,
+      "middle": 80,
+      "heading": {
+       "text": "걸어온 길",
+       "size": 22,
+       "tag": "h3"
+      },
+      "left": 277,
+      "right": 44,
+      "textLeft": 277,
+      "textRight": 44,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div.skill",
+      "tag": "div",
+      "top": 3745,
+      "height": 643,
+      "words": 91,
+      "media": 1,
+      "middle": 80,
+      "heading": {
+       "text": "영업 전략",
+       "size": 18,
+       "tag": "h3"
+      },
+      "left": 277,
+      "right": 59,
+      "textLeft": 891,
+      "textRight": 59,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div#onto.onto",
+      "tag": "div",
+      "top": 4571,
+      "height": 1065,
+      "words": 103,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "이승현",
+       "size": 24,
+       "tag": "span"
+      },
+      "left": 277,
+      "right": 37,
+      "textLeft": 299,
+      "textRight": 81,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div.road",
+      "tag": "div",
+      "top": 5778,
+      "height": 643,
+      "words": 60,
+      "media": 0,
+      "middle": 144,
+      "heading": {
+       "text": "현장과 시장을 배운 시간",
+       "size": 16,
+       "tag": "h4"
+      },
+      "left": 277,
+      "right": 44,
+      "textLeft": 277,
+      "textRight": 44,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#factory",
+      "tag": "section",
+      "top": 6568,
+      "height": 919,
+      "words": 128,
+      "media": 2,
+      "middle": 0,
+      "heading": {
+       "text": "제품이 되는 전 공정을 압니다",
+       "size": 52,
+       "tag": "h2"
+      },
+      "left": 277,
+      "right": 37,
+      "textLeft": 277,
+      "textRight": 50,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#ai",
+      "tag": "section",
+      "top": 7487,
+      "height": 1151,
+      "words": 452,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "AI 서비스를 계약까지 잇습니다",
+       "size": 52,
+       "tag": "h2"
+      },
+      "left": 277,
+      "right": 42,
+      "textLeft": 277,
+      "textRight": 42,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#agents",
+      "tag": "section",
+      "top": 8638,
+      "height": 1032,
+      "words": 334,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "AI 에이전트를",
+       "size": 52,
+       "tag": "h2"
+      },
+      "left": 277,
+      "right": 37,
+      "textLeft": 277,
+      "textRight": 40,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#events",
+      "tag": "section",
+      "top": 9671,
+      "height": 1758,
+      "words": 279,
+      "media": 1,
+      "middle": 27,
+      "heading": {
+       "text": "발로 찾은 전시와 세미나",
+       "size": 52,
+       "tag": "h2"
+      },
+      "left": 277,
+      "right": 37,
+      "textLeft": 277,
+      "textRight": 39,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#clients",
+      "tag": "section",
+      "top": 11429,
+      "height": 1717,
+      "words": 284,
+      "media": 0,
+      "middle": 78,
+      "heading": {
+       "text": "제조·로봇",
+       "size": 22,
+       "tag": "h3"
+      },
+      "left": 277,
+      "right": 57,
+      "textLeft": 277,
+      "textRight": 57,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#robotics",
+      "tag": "section",
+      "top": 13146,
+      "height": 897,
+      "words": 44,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "로봇을 직접 움직이며 배웠습니다",
+       "size": 52,
+       "tag": "h2"
+      },
+      "left": 277,
+      "right": 37,
+      "textLeft": 277,
+      "textRight": 53,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#contact.contact",
+      "tag": "section",
+      "top": 14043,
+      "height": 900,
+      "words": 94,
+      "media": 1,
+      "middle": 38,
+      "heading": {
+       "text": "sfsilver01@gmail.com",
+       "size": 85,
+       "tag": "a"
+      },
+      "left": 277,
+      "right": 0,
+      "textLeft": 277,
+      "textRight": 542,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 277,
+      "n": 27
+     },
+     {
+      "x": 950,
+      "n": 8
+     },
+     {
+      "x": 869,
+      "n": 4
+     },
+     {
+      "x": 906,
+      "n": 2
+     },
+     {
+      "x": 970,
+      "n": 2
+     },
+     {
+      "x": 1126,
+      "n": 2
+     },
+     {
+      "x": 1144,
+      "n": 2
+     },
+     {
+      "x": 305,
+      "n": 1
+     },
+     {
+      "x": 669,
+      "n": 1
+     },
+     {
+      "x": 716,
+      "n": 1
+     },
+     {
+      "x": 1060,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 51,
+    "bodySize": 17,
+    "stage": false,
+    "explains": false,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 768,
+   "height": 1024,
+   "load": "load",
+   "screens": 12,
+   "filled": [
+    1,
+    0.8,
+    0.61,
+    0.44,
+    0.74,
+    0.79,
+    0.76,
+    0.61,
+    0.59,
+    0.74,
+    0.67,
+    0.34
+   ],
+   "motion": {
+    "elements": 70,
+    "css": 7,
+    "transitions": 63,
+    "scripted": 0,
+    "videos": 1,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "page": {
+     "height": 18513,
+     "screens": 18.1,
+     "words": 2047,
+     "img": 15,
+     "video": 1,
+     "canvas": 1,
+     "svg": 2,
+     "sections": 13,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 6,
+     "uiAbuse": false,
+     "realPictures": 11,
+     "videoCount": 1,
+     "uiPictures": 6,
+     "pictureSamples": [
+      "opening.webp",
+      "brief-minister.webp",
+      "brief-group.webp",
+      "appoint.webp",
+      "rikkei.webp",
+      "hall.webp",
+      "gybm.webp",
+      "line.webp"
+     ],
+     "blendText": 0,
+     "sideScrollers": 1,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "현장의 고민을 듣고 AI로 함께 풉니다",
+     "words": 6,
+     "chars": 21,
+     "lines": 2,
+     "size": 60,
+     "vw": 7.8,
+     "font": "Pretendard Variable",
+     "weight": 700,
+     "tracking": -0.045,
+     "leading": 0.98,
+     "upper": true,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.9,
+     "top": 615,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "현장의 고민을 듣고 AI로 함께 풉니다",
+     "words": 6,
+     "lines": 2,
+     "size": 60,
+     "font": "Pretendard Variable"
+    },
+    "headings": [
+     {
+      "text": "현장의 고민을 듣고 AI로 함께 풉니다",
+      "words": 6,
+      "chars": 21,
+      "lines": 2,
+      "size": 60,
+      "vw": 7.8,
+      "font": "Pretendard Variable",
+      "weight": 700,
+      "tracking": -0.045,
+      "leading": 0.98,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 615,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "이승현",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 28,
+      "vw": 3.6,
+      "font": "Pretendard Variable",
+      "weight": 650,
+      "tracking": 0,
+      "leading": 1.6,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.09,
+      "top": 909,
+      "tag": "b",
+      "kind": "statement"
+     },
+     {
+      "text": "베트남과 동남아 시장을 잇는 사업개발 전문가를 꿈꿉니다",
+      "words": 7,
+      "chars": 30,
+      "lines": 2,
+      "size": 37.7,
+      "vw": 4.9,
+      "font": "Pretendard Variable",
+      "weight": 700,
+      "tracking": -0.04,
+      "leading": 1.14,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.95,
+      "top": 1128,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "현장과 AI를 함께 다룹니다",
+      "words": 4,
+      "chars": 15,
+      "lines": 1,
+      "size": 37.7,
+      "vw": 4.9,
+      "font": "Pretendard Variable",
+      "weight": 700,
+      "tracking": -0.04,
+      "leading": 1.14,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.95,
+      "top": 4111,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "이승현",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 26,
+      "vw": 3.4,
+      "font": "Pretendard Variable",
+      "weight": 700,
+      "tracking": -0.04,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.22,
+      "top": 6120,
+      "tag": "h4",
+      "kind": "heading"
+     },
+     {
+      "text": "제품이 되는 전 공정을 압니다",
+      "words": 5,
+      "chars": 16,
+      "lines": 1,
+      "size": 37.7,
+      "vw": 4.9,
+      "font": "Pretendard Variable",
+      "weight": 700,
+      "tracking": -0.04,
+      "leading": 1.14,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.95,
+      "top": 7450,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "AI 서비스를 계약까지 잇습니다",
+      "words": 4,
+      "chars": 17,
+      "lines": 1,
+      "size": 37.7,
+      "vw": 4.9,
+      "font": "Pretendard Variable",
+      "weight": 700,
+      "tracking": -0.04,
+      "leading": 1.14,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.95,
+      "top": 8329,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "글로벌 제약회사",
+      "words": 2,
+      "chars": 8,
+      "lines": 1,
+      "size": 27.6,
+      "vw": 3.6,
+      "font": "Pretendard Variable",
+      "weight": 700,
+      "tracking": -0.045,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.4,
+      "top": 8533,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "국내 대기업 로봇계열사",
+      "words": 3,
+      "chars": 12,
+      "lines": 1,
+      "size": 27.6,
+      "vw": 3.6,
+      "font": "Pretendard Variable",
+      "weight": 700,
+      "tracking": -0.045,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.4,
+      "top": 8533,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "AI 에이전트를 직접 만들어 씁니다",
+      "words": 5,
+      "chars": 19,
+      "lines": 2,
+      "size": 37.7,
+      "vw": 4.9,
+      "font": "Pretendard Variable",
+      "weight": 700,
+      "tracking": -0.04,
+      "leading": 1.14,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.95,
+      "top": 9987,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "82%",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 27.9,
+      "vw": 3.6,
+      "font": "Pretendard Variable",
+      "weight": 700,
+      "tracking": -0.04,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.17,
+      "top": 10267,
+      "tag": "span",
+      "kind": "statement"
+     },
+     {
+      "text": "발로 찾은 전시와 세미나",
+      "words": 4,
+      "chars": 13,
+      "lines": 1,
+      "size": 37.7,
+      "vw": 4.9,
+      "font": "Pretendard Variable",
+      "weight": 700,
+      "tracking": -0.04,
+      "leading": 1.14,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.95,
+      "top": 11343,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "PI부터 수주까지 사업 기회를 만들었습니다",
+      "words": 5,
+      "chars": 23,
+      "lines": 2,
+      "size": 37.7,
+      "vw": 4.9,
+      "font": "Pretendard Variable",
+      "weight": 700,
+      "tracking": -0.04,
+      "leading": 1.14,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.95,
+      "top": 13413,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "로봇을 직접 움직이며 배웠습니다",
+      "words": 4,
+      "chars": 17,
+      "lines": 1,
+      "size": 37.7,
+      "vw": 4.9,
+      "font": "Pretendard Variable",
+      "weight": 700,
+      "tracking": -0.04,
+      "leading": 1.14,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.95,
+      "top": 16410,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "커피 한잔하며 이야기 나누고 싶습니다",
+      "words": 5,
+      "chars": 20,
+      "lines": 2,
+      "size": 37.7,
+      "vw": 4.9,
+      "font": "Pretendard Variable",
+      "weight": 700,
+      "tracking": -0.04,
+      "leading": 1.14,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.53,
+      "top": 17625,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "sfsilver01@gmail.com",
+      "words": 1,
+      "chars": 20,
+      "lines": 1,
+      "size": 55.4,
+      "vw": 7.2,
+      "font": "Archivo",
+      "weight": 800,
+      "tracking": -0.01,
+      "leading": 0.9,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.53,
+      "top": 17955,
+      "tag": "a",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 16,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 4,
+     "centered": 0,
+     "medianWords": 4,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Pretendard Variable",
+       "share": 1,
+       "mono": false
+      },
+      {
+       "family": "Archivo",
+       "share": 0,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      12,
+      15,
+      16,
+      17,
+      18,
+      20,
+      23,
+      26,
+      28,
+      38,
+      55,
+      60
+     ],
+     "sizeCount": 12,
+     "notLoaded": [],
+     "body": {
+      "font": "Pretendard Variable",
+      "size": 17,
+      "leading": 1.6,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 17.6
+     },
+     "measureChars": 68,
+     "max": {
+      "size": 60,
+      "vw": 7.8,
+      "font": "Pretendard Variable",
+      "text": "현장의 고민을 듣고AI로 함께 풉니다"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0.18,
+     "centerShare": 0.01,
+     "smallText": 0
+    },
+    "eyebrows": [
+     {
+      "text": "데이터 입력, 정산, 리포트 같은 반복 업무를 자동화했습니다.",
+      "above": "AI 에이전트를 직접 만들어 씁니다",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 16,
+      "top": 9885
+     }
+    ],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#0c0d0e",
+     "bodyBgHsl": {
+      "h": 210,
+      "s": 0.08,
+      "l": 0.05
+     },
+     "dark": true,
+     "sectionBgs": [
+      {
+       "color": "#03060a",
+       "top": 0,
+       "hsl": {
+        "h": 214,
+        "s": 0.54,
+        "l": 0.03
+       }
+      },
+      {
+       "color": "#101213",
+       "top": 5586,
+       "hsl": {
+        "h": 200,
+        "s": 0.09,
+        "l": 0.07
+       }
+      },
+      {
+       "color": "#0c0d0e",
+       "top": 16560,
+       "hsl": {
+        "h": 210,
+        "s": 0.08,
+        "l": 0.05
+       }
+      },
+      {
+       "color": "#191b1c",
+       "top": 17513,
+       "hsl": {
+        "h": 200,
+        "s": 0.06,
+        "l": 0.1
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#f2f4f4",
+       "share": 0.64
+      },
+      {
+       "color": "#a3a9ab",
+       "share": 0.27
+      },
+      {
+       "color": "#9aa2a5",
+       "share": 0.02
+      },
+      {
+       "color": "#cfd4d5",
+       "share": 0.01
+      },
+      {
+       "color": "#e6ecef",
+       "share": 0.01
+      }
+     ],
+     "button": {
+      "bg": "#3a4144",
+      "hsl": {
+       "h": 198,
+       "s": 0.08,
+       "l": 0.25
+      },
+      "fg": "#f2f4f4"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 14,
+     "inHero": 2,
+     "radius": 0,
+     "height": 68,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "본문으로 건너뛰기",
+      "프로필 보기"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 6,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 6,
+     "boxRadius": 7,
+     "squareMedia": 13,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 6,
+       "iconTopped": false,
+       "rounded": false,
+       "top": 4826
+      },
+      {
+       "count": 4,
+       "iconTopped": false,
+       "rounded": false,
+       "top": 6214
+      },
+      {
+       "count": 3,
+       "iconTopped": false,
+       "rounded": false,
+       "top": 8098
+      },
+      {
+       "count": 11,
+       "iconTopped": false,
+       "rounded": false,
+       "top": 9061
+      }
+     ]
+    },
+    "heroMedia": [
+     {
+      "type": "img",
+      "ratio": 0.59
+     },
+     {
+      "type": "video",
+      "ratio": 0.59
+     }
+    ],
+    "nav": {
+     "links": 10,
+     "fixed": true,
+     "height": 56,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "archivo",
+     "pretendard variable"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "pageH": 18513,
+    "margins": {
+     "left": 20,
+     "right": 20
+    },
+    "sections": [
+     {
+      "sel": "section#top.opening.play",
+      "tag": "section",
+      "top": 0,
+      "height": 1024,
+      "words": 8,
+      "media": 2,
+      "middle": 254,
+      "heading": null,
+      "left": 20,
+      "right": 20,
+      "textLeft": 20,
+      "textRight": 38,
+      "fullBleed": true,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "div.head.intro-head",
+      "tag": "div",
+      "top": 1128,
+      "height": 184,
+      "words": 32,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "베트남과 동남아 시장을 잇는",
+       "size": 38,
+       "tag": "h2"
+      },
+      "left": 20,
+      "right": 172,
+      "textLeft": 20,
+      "textRight": 172,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div.meet",
+      "tag": "div",
+      "top": 1348,
+      "height": 784,
+      "words": 24,
+      "media": 2,
+      "middle": 0,
+      "heading": null,
+      "left": 20,
+      "right": 20,
+      "textLeft": 414,
+      "textRight": 54,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div.ways",
+      "tag": "div",
+      "top": 2187,
+      "height": 144,
+      "words": 50,
+      "media": 0,
+      "middle": 65,
+      "heading": {
+       "text": "고객을 먼저 찾아갑니다",
+       "size": 20,
+       "tag": "h3"
+      },
+      "left": 20,
+      "right": 24,
+      "textLeft": 20,
+      "textRight": 24,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div.gallery",
+      "tag": "div",
+      "top": 2430,
+      "height": 621,
+      "words": 36,
+      "media": 4,
+      "middle": 12,
+      "heading": null,
+      "left": 20,
+      "right": 20,
+      "textLeft": 20,
+      "textRight": 20,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div.path",
+      "tag": "div",
+      "top": 3107,
+      "height": 900,
+      "words": 119,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "걸어온 길",
+       "size": 20,
+       "tag": "h3"
+      },
+      "left": 20,
+      "right": 36,
+      "textLeft": 20,
+      "textRight": 36,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div.skill",
+      "tag": "div",
+      "top": 4261,
+      "height": 1118,
+      "words": 91,
+      "media": 1,
+      "middle": 19,
+      "heading": null,
+      "left": 42,
+      "right": 42,
+      "textLeft": 42,
+      "textRight": 42,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div#onto.onto",
+      "tag": "div",
+      "top": 5586,
+      "height": 974,
+      "words": 103,
+      "media": 1,
+      "middle": 0,
+      "heading": null,
+      "left": 20,
+      "right": 20,
+      "textLeft": 42,
+      "textRight": 64,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div.road",
+      "tag": "div",
+      "top": 6699,
+      "height": 643,
+      "words": 60,
+      "media": 0,
+      "middle": 98,
+      "heading": {
+       "text": "현장과 시장을 배운 시간",
+       "size": 16,
+       "tag": "h4"
+      },
+      "left": 20,
+      "right": 11,
+      "textLeft": 20,
+      "textRight": 11,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#factory",
+      "tag": "section",
+      "top": 7450,
+      "height": 879,
+      "words": 128,
+      "media": 2,
+      "middle": 0,
+      "heading": {
+       "text": "제품이 되는 전 공정을 압니다",
+       "size": 38,
+       "tag": "h2"
+      },
+      "left": 20,
+      "right": 20,
+      "textLeft": 20,
+      "textRight": 21,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div.head",
+      "tag": "div",
+      "top": 8329,
+      "height": 141,
+      "words": 24,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "AI 서비스를 계약까지 잇습니다",
+       "size": 38,
+       "tag": "h2"
+      },
+      "left": 20,
+      "right": 213,
+      "textLeft": 20,
+      "textRight": 213,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div.wins",
+      "tag": "div",
+      "top": 8505,
+      "height": 373,
+      "words": 54,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "글로벌 제약회사",
+       "size": 28,
+       "tag": "p"
+      },
+      "left": 48,
+      "right": 71,
+      "textLeft": 48,
+      "textRight": 71,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div.projects",
+      "tag": "div",
+      "top": 9061,
+      "height": 821,
+      "words": 303,
+      "media": 0,
+      "middle": 44,
+      "heading": null,
+      "left": 40,
+      "right": 40,
+      "textLeft": 40,
+      "textRight": 40,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#agents",
+      "tag": "section",
+      "top": 9987,
+      "height": 1356,
+      "words": 334,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "AI 에이전트를",
+       "size": 38,
+       "tag": "h2"
+      },
+      "left": 20,
+      "right": 20,
+      "textLeft": 20,
+      "textRight": 43,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#events",
+      "tag": "section",
+      "top": 11343,
+      "height": 2069,
+      "words": 279,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "발로 찾은 전시와 세미나",
+       "size": 38,
+       "tag": "h2"
+      },
+      "left": 20,
+      "right": 39,
+      "textLeft": 20,
+      "textRight": 39,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div.head",
+      "tag": "div",
+      "top": 13413,
+      "height": 184,
+      "words": 31,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "PI부터 수주까지",
+       "size": 38,
+       "tag": "h2"
+      },
+      "left": 20,
+      "right": 213,
+      "textLeft": 20,
+      "textRight": 213,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div.clients",
+      "tag": "div",
+      "top": 13632,
+      "height": 2674,
+      "words": 258,
+      "media": 0,
+      "middle": 179,
+      "heading": {
+       "text": "제조·로봇",
+       "size": 20,
+       "tag": "h3"
+      },
+      "left": 20,
+      "right": 40,
+      "textLeft": 20,
+      "textRight": 40,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#robotics",
+      "tag": "section",
+      "top": 16410,
+      "height": 1103,
+      "words": 44,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "로봇을 직접 움직이며 배웠습니다",
+       "size": 38,
+       "tag": "h2"
+      },
+      "left": 20,
+      "right": 20,
+      "textLeft": 20,
+      "textRight": 91,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#contact.contact",
+      "tag": "section",
+      "top": 17513,
+      "height": 1000,
+      "words": 94,
+      "media": 1,
+      "middle": 21,
+      "heading": {
+       "text": "sfsilver01@gmail.com",
+       "size": 55,
+       "tag": "a"
+      },
+      "left": 20,
+      "right": 0,
+      "textLeft": 20,
+      "textRight": 343,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [],
+    "edgeText": [
+     {
+      "text": "2040",
+      "side": "right",
+      "px": 11
+     }
+    ],
+    "edges": [
+     {
+      "x": 20,
+      "n": 41
+     },
+     {
+      "x": 48,
+      "n": 3
+     },
+     {
+      "x": 414,
+      "n": 3
+     },
+     {
+      "x": 361,
+      "n": 2
+     },
+     {
+      "x": 399,
+      "n": 2
+     },
+     {
+      "x": 273,
+      "n": 1
+     },
+     {
+      "x": 527,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 53,
+    "bodySize": 17,
+    "stage": false,
+    "explains": false,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 390,
+   "height": 844,
+   "load": "load",
+   "screens": 12,
+   "filled": [
+    1,
+    0.83,
+    0.6,
+    0.78,
+    0.81,
+    0.44,
+    0.72,
+    0.92,
+    0.73,
+    0.92,
+    0.89,
+    0.63
+   ],
+   "motion": {
+    "elements": 74,
+    "css": 7,
+    "transitions": 67,
+    "scripted": 0,
+    "videos": 1,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "page": {
+     "height": 23197,
+     "screens": 27.5,
+     "words": 2050,
+     "img": 15,
+     "video": 1,
+     "canvas": 1,
+     "svg": 2,
+     "sections": 13,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 6,
+     "uiAbuse": false,
+     "realPictures": 10,
+     "videoCount": 1,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "opening.webp",
+      "brief-minister.webp",
+      "brief-group.webp",
+      "appoint.webp",
+      "rikkei.webp",
+      "hall.webp",
+      "gybm.webp",
+      "line.webp"
+     ],
+     "blendText": 0,
+     "sideScrollers": 2,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "현장의 고민을 듣고 AI로 함께 풉니다",
+     "words": 6,
+     "chars": 21,
+     "lines": 2,
+     "size": 42.9,
+     "vw": 11,
+     "font": "Pretendard Variable",
+     "weight": 700,
+     "tracking": -0.045,
+     "leading": 0.98,
+     "upper": true,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.84,
+     "top": 422,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "현장의 고민을 듣고 AI로 함께 풉니다",
+     "words": 6,
+     "lines": 2,
+     "size": 42.9,
+     "font": "Pretendard Variable"
+    },
+    "headings": [
+     {
+      "text": "현장의 고민을 듣고 AI로 함께 풉니다",
+      "words": 6,
+      "chars": 21,
+      "lines": 2,
+      "size": 42.9,
+      "vw": 11,
+      "font": "Pretendard Variable",
+      "weight": 700,
+      "tracking": -0.045,
+      "leading": 0.98,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.84,
+      "top": 422,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "이승현",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 28,
+      "vw": 7.2,
+      "font": "Pretendard Variable",
+      "weight": 650,
+      "tracking": 0,
+      "leading": 1.6,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.19,
+      "top": 733,
+      "tag": "b",
+      "kind": "statement"
+     },
+     {
+      "text": "베트남과 동남아 시장을 잇는 사업개발 전문가를 꿈꿉니다",
+      "words": 7,
+      "chars": 30,
+      "lines": 2,
+      "size": 32,
+      "vw": 8.2,
+      "font": "Pretendard Variable",
+      "weight": 700,
+      "tracking": -0.04,
+      "leading": 1.14,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 948,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "베트남 장관님께 한국 시장을 브리핑했습니다",
+      "words": 5,
+      "chars": 23,
+      "lines": 2,
+      "size": 22,
+      "vw": 5.6,
+      "font": "Pretendard Variable",
+      "weight": 650,
+      "tracking": -0.035,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.79,
+      "top": 1700,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "현장과 AI를 함께 다룹니다",
+      "words": 4,
+      "chars": 15,
+      "lines": 1,
+      "size": 32,
+      "vw": 8.2,
+      "font": "Pretendard Variable",
+      "weight": 700,
+      "tracking": -0.04,
+      "leading": 1.14,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 5174,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "이승현",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Pretendard Variable",
+      "weight": 700,
+      "tracking": -0.04,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.82,
+      "top": 7566,
+      "tag": "h4",
+      "kind": "heading"
+     },
+     {
+      "text": "제품이 되는 전 공정을 압니다",
+      "words": 5,
+      "chars": 16,
+      "lines": 1,
+      "size": 32,
+      "vw": 8.2,
+      "font": "Pretendard Variable",
+      "weight": 700,
+      "tracking": -0.04,
+      "leading": 1.14,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 9381,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "AI 서비스를 계약까지 잇습니다",
+      "words": 4,
+      "chars": 17,
+      "lines": 2,
+      "size": 32,
+      "vw": 8.2,
+      "font": "Pretendard Variable",
+      "weight": 700,
+      "tracking": -0.04,
+      "leading": 1.14,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 10905,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "글로벌 제약회사",
+      "words": 2,
+      "chars": 8,
+      "lines": 1,
+      "size": 26,
+      "vw": 6.7,
+      "font": "Pretendard Variable",
+      "weight": 700,
+      "tracking": -0.045,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.77,
+      "top": 11167,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "국내 대기업 로봇계열사",
+      "words": 3,
+      "chars": 12,
+      "lines": 1,
+      "size": 26,
+      "vw": 6.7,
+      "font": "Pretendard Variable",
+      "weight": 700,
+      "tracking": -0.045,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.77,
+      "top": 11365,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "AI 에이전트를 직접 만들어 씁니다",
+      "words": 5,
+      "chars": 19,
+      "lines": 2,
+      "size": 32,
+      "vw": 8.2,
+      "font": "Pretendard Variable",
+      "weight": 700,
+      "tracking": -0.04,
+      "leading": 1.14,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 13217,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "발로 찾은 전시와 세미나",
+      "words": 4,
+      "chars": 13,
+      "lines": 1,
+      "size": 32,
+      "vw": 8.2,
+      "font": "Pretendard Variable",
+      "weight": 700,
+      "tracking": -0.04,
+      "leading": 1.14,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 14283,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "PI부터 수주까지 사업 기회를 만들었습니다",
+      "words": 5,
+      "chars": 23,
+      "lines": 2,
+      "size": 32,
+      "vw": 8.2,
+      "font": "Pretendard Variable",
+      "weight": 700,
+      "tracking": -0.04,
+      "leading": 1.14,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 17553,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "로봇을 직접 움직이며 배웠습니다",
+      "words": 4,
+      "chars": 17,
+      "lines": 2,
+      "size": 32,
+      "vw": 8.2,
+      "font": "Pretendard Variable",
+      "weight": 700,
+      "tracking": -0.04,
+      "leading": 1.14,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 20607,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "커피 한잔하며 이야기 나누고 싶습니다",
+      "words": 5,
+      "chars": 20,
+      "lines": 2,
+      "size": 32,
+      "vw": 8.2,
+      "font": "Pretendard Variable",
+      "weight": 700,
+      "tracking": -0.04,
+      "leading": 1.14,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 22283,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "sfsilver01@gmail.com",
+      "words": 1,
+      "chars": 20,
+      "lines": 1,
+      "size": 48.9,
+      "vw": 12.5,
+      "font": "Archivo",
+      "weight": 800,
+      "tracking": -0.01,
+      "leading": 0.9,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 22621,
+      "tag": "a",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 16,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 3,
+     "centered": 0,
+     "medianWords": 4,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Pretendard Variable",
+       "share": 1,
+       "mono": false
+      },
+      {
+       "family": "Archivo",
+       "share": 0,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      11,
+      13,
+      15,
+      16,
+      17,
+      18,
+      19,
+      22,
+      24,
+      26,
+      28,
+      32,
+      43,
+      49
+     ],
+     "sizeCount": 14,
+     "notLoaded": [],
+     "body": {
+      "font": "Pretendard Variable",
+      "size": 17,
+      "leading": 1.6,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 17.6
+     },
+     "measureChars": 42,
+     "max": {
+      "size": 48.9,
+      "vw": 12.5,
+      "font": "Archivo",
+      "text": "sfsilver01@gmail.com"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0.19,
+     "centerShare": 0.02,
+     "smallText": 0
+    },
+    "eyebrows": [
+     {
+      "text": "콜센터 솔루션과 SAP를 Java Connector로 실시간 연결했습니다.",
+      "above": "AI 에이전트를 직접 만들어 씁니다",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 16,
+      "top": 13115
+     }
+    ],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#0c0d0e",
+     "bodyBgHsl": {
+      "h": 210,
+      "s": 0.08,
+      "l": 0.05
+     },
+     "dark": true,
+     "sectionBgs": [
+      {
+       "color": "#03060a",
+       "top": 0,
+       "hsl": {
+        "h": 214,
+        "s": 0.54,
+        "l": 0.03
+       }
+      },
+      {
+       "color": "#101213",
+       "top": 7069,
+       "hsl": {
+        "h": 200,
+        "s": 0.09,
+        "l": 0.07
+       }
+      },
+      {
+       "color": "#191b1c",
+       "top": 8772,
+       "hsl": {
+        "h": 200,
+        "s": 0.06,
+        "l": 0.1
+       }
+      },
+      {
+       "color": "#0c0d0e",
+       "top": 20813,
+       "hsl": {
+        "h": 210,
+        "s": 0.08,
+        "l": 0.05
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#f2f4f4",
+       "share": 0.66
+      },
+      {
+       "color": "#a3a9ab",
+       "share": 0.29
+      },
+      {
+       "color": "#cfd4d5",
+       "share": 0.01
+      },
+      {
+       "color": "#e6ecef",
+       "share": 0.01
+      },
+      {
+       "color": "#0c0d0e",
+       "share": 0
+      }
+     ],
+     "button": {
+      "bg": "#3a4144",
+      "hsl": {
+       "h": 198,
+       "s": 0.08,
+       "l": 0.25
+      },
+      "fg": "#f2f4f4"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 14,
+     "inHero": 2,
+     "radius": 0,
+     "height": 67,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "본문으로 건너뛰기",
+      "프로필 보기"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 6,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 13,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [
+     {
+      "type": "img",
+      "ratio": 0.36
+     },
+     {
+      "type": "video",
+      "ratio": 0.36
+     }
+    ],
+    "nav": {
+     "links": 10,
+     "fixed": true,
+     "height": 56,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "archivo",
+     "pretendard variable"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "pageH": 23197,
+    "margins": {
+     "left": 16,
+     "right": 16
+    },
+    "sections": [
+     {
+      "sel": "section#top.opening.play",
+      "tag": "section",
+      "top": 0,
+      "height": 844,
+      "words": 8,
+      "media": 2,
+      "middle": 21,
+      "heading": null,
+      "left": 16,
+      "right": 16,
+      "textLeft": 16,
+      "textRight": 34,
+      "fullBleed": true,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "div.head.intro-head",
+      "tag": "div",
+      "top": 948,
+      "height": 225,
+      "words": 32,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "베트남과 동남아 시장을 잇는",
+       "size": 32,
+       "tag": "h2"
+      },
+      "left": 16,
+      "right": 36,
+      "textLeft": 16,
+      "textRight": 36,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div.meet",
+      "tag": "div",
+      "top": 1209,
+      "height": 690,
+      "words": 24,
+      "media": 2,
+      "middle": 0,
+      "heading": {
+       "text": "베트남 장관님께 한국 시장을 브리핑했습니다",
+       "size": 22,
+       "tag": "h3"
+      },
+      "left": 16,
+      "right": 16,
+      "textLeft": 40,
+      "textRight": 50,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div.ways",
+      "tag": "div",
+      "top": 1955,
+      "height": 347,
+      "words": 50,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "고객을 먼저 찾아갑니다",
+       "size": 19,
+       "tag": "h3"
+      },
+      "left": 16,
+      "right": 31,
+      "textLeft": 16,
+      "textRight": 31,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div.gallery",
+      "tag": "div",
+      "top": 2400,
+      "height": 1247,
+      "words": 36,
+      "media": 4,
+      "middle": 0,
+      "heading": null,
+      "left": 16,
+      "right": 16,
+      "textLeft": 16,
+      "textRight": 16,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div.path",
+      "tag": "div",
+      "top": 3703,
+      "height": 1367,
+      "words": 119,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "걸어온 길",
+       "size": 19,
+       "tag": "h3"
+      },
+      "left": 16,
+      "right": 35,
+      "textLeft": 16,
+      "textRight": 35,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div.head",
+      "tag": "div",
+      "top": 5174,
+      "height": 134,
+      "words": 18,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "현장과 AI를 함께 다룹니다",
+       "size": 32,
+       "tag": "h2"
+      },
+      "left": 16,
+      "right": 31,
+      "textLeft": 16,
+      "textRight": 31,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div.skill",
+      "tag": "div",
+      "top": 5344,
+      "height": 1464,
+      "words": 91,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "영업 전략",
+       "size": 18,
+       "tag": "h3"
+      },
+      "left": 16,
+      "right": 16,
+      "textLeft": 38,
+      "textRight": 38,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div#onto.onto",
+      "tag": "div",
+      "top": 7069,
+      "height": 1350,
+      "words": 103,
+      "media": 1,
+      "middle": 69,
+      "heading": {
+       "text": "이승현",
+       "size": 24,
+       "tag": "h4"
+      },
+      "left": 0,
+      "right": 0,
+      "textLeft": -90,
+      "textRight": -97,
+      "fullBleed": true,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div.road",
+      "tag": "div",
+      "top": 8556,
+      "height": 717,
+      "words": 53,
+      "media": 0,
+      "middle": 36,
+      "heading": {
+       "text": "현장과 시장을 배운 시간",
+       "size": 16,
+       "tag": "h4"
+      },
+      "left": 34,
+      "right": 40,
+      "textLeft": 34,
+      "textRight": 40,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div.head",
+      "tag": "div",
+      "top": 9381,
+      "height": 134,
+      "words": 21,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "제품이 되는 전 공정을 압니다",
+       "size": 32,
+       "tag": "h2"
+      },
+      "left": 16,
+      "right": 31,
+      "textLeft": 16,
+      "textRight": 31,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div.duo",
+      "tag": "div",
+      "top": 9551,
+      "height": 830,
+      "words": 77,
+      "media": 2,
+      "middle": 0,
+      "heading": {
+       "text": "공정을 고치던 4년",
+       "size": 19,
+       "tag": "h3"
+      },
+      "left": 16,
+      "right": 16,
+      "textLeft": 16,
+      "textRight": 27,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div.head",
+      "tag": "div",
+      "top": 10905,
+      "height": 198,
+      "words": 24,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "AI 서비스를 계약까지 잇습니다",
+       "size": 32,
+       "tag": "h2"
+      },
+      "left": 16,
+      "right": 25,
+      "textLeft": 16,
+      "textRight": 25,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div.wins",
+      "tag": "div",
+      "top": 11139,
+      "height": 564,
+      "words": 54,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "글로벌 제약회사",
+       "size": 26,
+       "tag": "p"
+      },
+      "left": 44,
+      "right": 55,
+      "textLeft": 44,
+      "textRight": 55,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div.projects",
+      "tag": "div",
+      "top": 11940,
+      "height": 1174,
+      "words": 331,
+      "media": 0,
+      "middle": 0,
+      "heading": null,
+      "left": 32,
+      "right": 32,
+      "textLeft": 32,
+      "textRight": 32,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#agents",
+      "tag": "section",
+      "top": 13217,
+      "height": 1065,
+      "words": 334,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "AI 에이전트를",
+       "size": 32,
+       "tag": "h2"
+      },
+      "left": 16,
+      "right": 16,
+      "textLeft": 16,
+      "textRight": 17,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div.head",
+      "tag": "div",
+      "top": 14283,
+      "height": 134,
+      "words": 24,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "발로 찾은 전시와 세미나",
+       "size": 32,
+       "tag": "h2"
+      },
+      "left": 16,
+      "right": 34,
+      "textLeft": 16,
+      "textRight": 34,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div#eventlist.events",
+      "tag": "div",
+      "top": 14573,
+      "height": 2876,
+      "words": 247,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "2026",
+       "size": 19,
+       "tag": "h3"
+      },
+      "left": 16,
+      "right": 16,
+      "textLeft": 16,
+      "textRight": 16,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div.head",
+      "tag": "div",
+      "top": 17553,
+      "height": 225,
+      "words": 31,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "PI부터 수주까지",
+       "size": 32,
+       "tag": "h2"
+      },
+      "left": 16,
+      "right": 17,
+      "textLeft": 16,
+      "textRight": 17,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div.clients",
+      "tag": "div",
+      "top": 17814,
+      "height": 2689,
+      "words": 258,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "제조·로봇",
+       "size": 19,
+       "tag": "h3"
+      },
+      "left": 16,
+      "right": 36,
+      "textLeft": 16,
+      "textRight": 36,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#robotics",
+      "tag": "section",
+      "top": 20607,
+      "height": 1076,
+      "words": 44,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "로봇을 직접 움직이며 배웠습니다",
+       "size": 32,
+       "tag": "h2"
+      },
+      "left": 16,
+      "right": 16,
+      "textLeft": 16,
+      "textRight": 24,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div.contact-in",
+      "tag": "div",
+      "top": 22171,
+      "height": 1027,
+      "words": 94,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "sfsilver01@gmail.com",
+       "size": 49,
+       "tag": "a"
+      },
+      "left": 16,
+      "right": 17,
+      "textLeft": 16,
+      "textRight": 17,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "img.contact-photo",
+      "tag": "img",
+      "top": 21683,
+      "height": 488,
+      "words": 0,
+      "media": 1,
+      "middle": 0,
+      "heading": null,
+      "left": null,
+      "right": null,
+      "textLeft": null,
+      "textRight": null,
+      "fullBleed": true,
+      "footer": true,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     }
+    ],
+    "gaps": [
+     {
+      "top": 476,
+      "height": 260
+     },
+     {
+      "top": 10380,
+      "height": 524
+     }
+    ],
+    "h1s": [],
+    "edgeText": [
+     {
+      "text": "제조업",
+      "side": "left",
+      "px": 8
+     },
+     {
+      "text": "베트남 시장",
+      "side": "left",
+      "px": 4
+     },
+     {
+      "text": "업무 자동화",
+      "side": "right",
+      "px": 12
+     }
+    ],
+    "edges": [
+     {
+      "x": 16,
+      "n": 46
+     },
+     {
+      "x": 40,
+      "n": 6
+     }
+    ],
+    "leftBlocks": 52,
+    "bodySize": 17,
+    "stage": false,
+    "explains": false,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  }
+ ],
+ "findings": [
+  {
+   "level": "WARN",
+   "id": "card-rows",
+   "width": 1440,
+   "message": "5 rows of identical boxed cards.",
+   "fix": "Vary the composition; not every section is a card grid.",
+   "alsoAt": [
+    768
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "size-count",
+   "width": 1440,
+   "message": "14 different font sizes (15, 16, 17, 18, 19, 22, 24, 29, 30, 33, 36, 53, 85, 112).",
+   "fix": "A page needs about five: display, heading, lead, body, small.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "font-not-dealt",
+   "width": 1440,
+   "message": "The sheet dealt Archivo and Archivo, but the page renders Pretendard Variable, Archivo.",
+   "fix": "Load the dealt face (the link on the sheet) and put it first in font-family. A build that falls back to a default face lands on the default look."
+  },
+  {
+   "level": "FAIL",
+   "id": "late-title",
+   "width": 1440,
+   "message": "The title is not readable 1.2s after the page loaded (it is at 0% opacity).",
+   "fix": "Put the headline in the HTML, painted on the first frame; the load sequence only adds arrival and is settled by 1.2s (references/motion.md, \"Load sequence in 1.2 seconds\"). No preloader, no gate, no waiting for the load event.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "off-centre",
+   "width": 1440,
+   "message": "The page sits off-centre: its content comes to 277px from the left edge but only to 37px from the right, at 1440px.",
+   "fix": "Give the page one pair of equal margins. Check the wrapper for a max-width without margin-inline: auto, a grid with an empty last column, or padding on one side only. If one side is meant to hold air, it must still be closed by something that reaches the margin (a picture, the navigation's last item, a figure)."
+  },
+  {
+   "level": "FAIL",
+   "id": "no-title",
+   "width": 1440,
+   "message": "The page has no visible h1.",
+   "fix": "Give the first screen a clear title in an h1 that says what this is (a name with what it does, the product with what it is for, the event with its date and place).",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "eyebrow",
+   "width": 768,
+   "message": "1 eyebrow/kicker label(s) above headings: \"데이터 입력, 정산, 리포트 같은 반복 업무를 자동화했습니다.\" above \"AI 에이전트를 직접 만들어 씁니다\"",
+   "fix": "Delete them. If the label carried real information, fold it into the headline or the supporting sentence.",
+   "alsoAt": [
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "side-scroll",
+   "width": 768,
+   "message": "1 row(s) scroll sideways with content past their edge.",
+   "fix": "Jurors and most visitors read a row cut at the edge as clipped, not as scrollable. Wrap it onto more lines, or end it inside the grid.",
+   "alsoAt": [
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "edge-text",
+   "width": 768,
+   "message": "1 text block(s) sit within 16px of the screen edge: \"2040\" (11px from the right)",
+   "fix": "Keep text inside the page margin (16–32px or more). Only display type deliberately bled past the edge may touch it.",
+   "alsoAt": [
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "blank-gap",
+   "width": 390,
+   "message": "1 stretch(es) of the page hold nothing at all: 524px at 10380px (the screen is 844px tall).",
+   "fix": "Close the gap: a section gap is 120–240px on desktop and 72–112px on a phone. Look for a min-height: 100vh on a short section, an empty grid row, a hidden element still holding its space, or a reveal that never fired. A deliberate rest is a placed picture or colour field, not nothing."
+  }
+ ],
+ "images": [
+  {
+   "viewport": "desktop",
+   "width": 1440,
+   "fold": "C:\\Users\\Henry Lee\\Desktop\\# Henry Vietnam 포트폴리오\\cinematic\\.taste-skill\\inspect\\desktop-fold.jpg",
+   "pages": [
+    "C:\\Users\\Henry Lee\\Desktop\\# Henry Vietnam 포트폴리오\\cinematic\\.taste-skill\\inspect\\desktop-page-01.jpg",
+    "C:\\Users\\Henry Lee\\Desktop\\# Henry Vietnam 포트폴리오\\cinematic\\.taste-skill\\inspect\\desktop-page-02.jpg",
+    "C:\\Users\\Henry Lee\\Desktop\\# Henry Vietnam 포트폴리오\\cinematic\\.taste-skill\\inspect\\desktop-page-03.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "tablet",
+   "width": 768,
+   "fold": "C:\\Users\\Henry Lee\\Desktop\\# Henry Vietnam 포트폴리오\\cinematic\\.taste-skill\\inspect\\tablet-fold.jpg",
+   "pages": [
+    "C:\\Users\\Henry Lee\\Desktop\\# Henry Vietnam 포트폴리오\\cinematic\\.taste-skill\\inspect\\tablet-page-01.jpg",
+    "C:\\Users\\Henry Lee\\Desktop\\# Henry Vietnam 포트폴리오\\cinematic\\.taste-skill\\inspect\\tablet-page-02.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "mobile",
+   "width": 390,
+   "fold": "C:\\Users\\Henry Lee\\Desktop\\# Henry Vietnam 포트폴리오\\cinematic\\.taste-skill\\inspect\\mobile-fold.jpg",
+   "pages": [
+    "C:\\Users\\Henry Lee\\Desktop\\# Henry Vietnam 포트폴리오\\cinematic\\.taste-skill\\inspect\\mobile-page-01.jpg",
+    "C:\\Users\\Henry Lee\\Desktop\\# Henry Vietnam 포트폴리오\\cinematic\\.taste-skill\\inspect\\mobile-page-02.jpg"
+   ],
+   "film": []
+  }
+ ]
+}
