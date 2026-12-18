@@ -27,36 +27,6 @@ function filmTick(f, now) {
   put(A, 1); const B = f.imgs[i + 1], mix = f.p === to ? Math.round(q - i) : clamp((q - i - .2) / .6); if (B && mix > 0) put(B, mix); f.c.classList.add('ready');
 }
 
-/* ---------- opening film: plays once like an ad, then hands over to the profile ---------- */
-(() => {
-  const op = $('.opening'); if (!op) return;
-  const v = $('.op-film', op), skip = $('.op-skip', op), snd = $('.op-sound', op), tEnd = +op.dataset.end;
-  const cues = JSON.parse(op.dataset.cues || '[]'), tagEls = $$('.op-line', op);
-  const label = () => { snd.setAttribute('aria-pressed', String(!v.muted)); snd.textContent = v.muted ? '소리 켜기' : '소리 끄기'; };
-  const quiet = () => { v.muted = true; label(); };
-  const finish = () => { op.classList.add('done'); tagEls.forEach((el) => el.classList.remove('on')); };
-  if (still || !v.canPlayType('video/mp4')) return;
-  op.classList.add('play'); skip.hidden = false; snd.hidden = false;
-  let started = false;
-  const fail = setTimeout(() => { if (!started) { op.classList.remove('play'); skip.hidden = snd.hidden = true; } }, 2500);
-  v.addEventListener('playing', () => { started = true; clearTimeout(fail); }, { once: true });
-  v.addEventListener('timeupdate', () => {
-    const t = v.currentTime;
-    tagEls.forEach((el, i) => el.classList.toggle('on', cues.some(([a, b, k]) => k === i && t >= a && t < b)));
-    if (t >= tEnd) finish();
-  });
-  v.addEventListener('ended', () => { finish(); quiet(); });
-  snd.addEventListener('click', () => { v.muted = !v.muted; unmuteOnTouch(false); label(); if (v.paused && !op.classList.contains('done')) v.play().catch(() => {}); });
-  skip.addEventListener('click', () => { v.pause(); quiet(); if (v.duration) v.currentTime = v.duration - .05; finish(); $('.op-end .btn', op).focus({ preventScroll: true }); });
-  new IntersectionObserver(([e]) => { if (!e.isIntersecting) v.pause(); else if (!v.ended && !(op.classList.contains('done') && v.paused && v.currentTime > v.duration - .1)) v.play().catch(() => {}); }, { threshold: .35 }).observe(op);
-  // sound on by default; browsers that refuse sound before any interaction get a muted start, and sound comes on at the first tap or key
-  const giveUp = () => { clearTimeout(fail); op.classList.remove('play'); skip.hidden = snd.hidden = true; };
-  const wake = (e) => { if (e.target.closest && e.target.closest('.op-ctl')) return; unmuteOnTouch(false); if (!op.classList.contains('done')) { v.muted = false; label(); } };
-  function unmuteOnTouch(on) { ['pointerdown', 'keydown'].forEach((t) => (on ? addEventListener : removeEventListener)(t, wake, true)); }
-  v.muted = false; label();
-  v.play().catch(() => { v.muted = true; label(); unmuteOnTouch(true); v.play().catch(giveUp); });
-})();
-
 /* ---------- tabs follow the section being read ---------- */
 const tabs = $$('#tabs a'), nav = $('#tabs'), secs = tabs.map((a) => $(a.hash)); let on = -1;
 function tabTick() {

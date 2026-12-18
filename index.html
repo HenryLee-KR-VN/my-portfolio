@@ -12,24 +12,30 @@
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap" rel="stylesheet">
 <link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"./fps/lib/build/three.module.min.js","three/addons/":"./fps/lib/addons/"}}</script>
 </head>
 <body>
 <a class="skip" href="#main">본문으로 건너뛰기</a>
-<section class="opening" id="top" aria-labelledby="name" data-end="21.9" data-cues='[[0.5, 3.9, 0], [4.6, 8.6, 1], [9.6, 13.6, 2], [16.9, 20.7, 3]]'>
-  <div class="op-stage">
-    <img class="op-poster" src="img/opening.webp" width="1600" height="900" alt="어두운 공장에서 흰 로봇 팔이 사람 손에 빛나는 완성품을 건네는 순간">
-    <video class="op-film" playsinline preload="auto" poster="img/opening-first.webp" aria-hidden="true"><source src="film/opening.mp4?v=tech31" type="video/mp4"></video>
-  </div>
-  <div class="op-lines" aria-hidden="true"><p class="op-line"><span style="--i:0">모든</span> <span style="--i:1">사업은</span> <span style="--i:2">현장의</span> <span style="--i:3">메모</span> <span style="--i:4">한</span> <span style="--i:5">장에서</span> <span style="--i:6">시작합니다</span></p><p class="op-line"><span style="--i:0">그</span> <span style="--i:1">메모를</span> <span style="--i:2">데이터와</span> <span style="--i:3">AI의</span> <span style="--i:4">언어로</span> <span style="--i:5">옮기고</span></p><p class="op-line"><span style="--i:0">로봇과</span> <span style="--i:1">자동화로</span> <span style="--i:2">실제로</span> <span style="--i:3">돌아가게</span> <span style="--i:4">만듭니다</span></p><p class="op-line"><span style="--i:0">그리고</span> <span style="--i:1">결과로</span> <span style="--i:2">건넵니다</span></p></div>
-  <div class="op-end">
+<section class="opening hl" id="top" aria-labelledby="name">
+  <picture><source media="(max-aspect-ratio: 1/1)" srcset="fps/g1/m/0000.webp"><img class="hl-poster" src="fps/g1/d/0000.webp" width="1600" height="900" alt="어두운 스튜디오에 선 흰색 휴머노이드 로봇. 손가락 관절과 센서까지 드러나는 고해상도 렌더"></picture>
+  <canvas class="hl-cv" aria-label="천천히 돌아가는 휴머노이드 로봇. 좌우로 끌면 직접 돌려 볼 수 있습니다"></canvas>
+  <div class="tw-scrim" aria-hidden="true"></div>
+  <p class="tw-mark"><b>이승현</b>사업기획·사업개발 전문가</p>
+  <div class="tw-copy">
     <h1 id="name">현장의 고민을 듣고<br>AI로 함께 풉니다</h1>
     <p>사업 기획부터 사업 개발까지, 현장의 메모 한 장을 AI 사업으로 만드는 이승현입니다.</p>
-    <p class="acts"><a class="btn" href="#about">프로필 보기</a></p>
-    <p class="op-made">이 영상은 유료 서비스 없이 제 PC에서 오픈 모델로 직접 만들었습니다. <a href="#made">제작 정보 보기</a></p>
+    <p class="acts"><button class="btn ta-go" type="button">로봇과 대화하기</button><a class="fp-alt" href="#about">프로필 보기</a></p>
   </div>
-  <p class="op-mark" aria-hidden="true"><b>이승현</b>AI 사업개발</p>
-  <div class="op-ctl"><button class="op-sound" type="button" aria-pressed="false" hidden>소리 켜기</button><button class="op-skip" type="button" hidden>건너뛰기</button></div>
+  <p class="hl-hint">좌우로 끌어 로봇을 돌려 보세요</p>
 </section>
+<div class="ta" hidden role="dialog" aria-modal="true" aria-label="휴머노이드 로봇과 1인칭 대화">
+  <div class="ta-stage"></div>
+  <p class="ta-load" aria-live="polite">로봇을 깨우는 중</p>
+  <div class="ta-top"><button class="ta-voice" type="button" aria-pressed="false">소리 켜기</button><button class="ta-exit" type="button">나가기</button></div>
+  <aside class="ta-card" hidden></aside>
+  <div class="ta-say" hidden><p class="ta-name">휴머노이드</p><p class="ta-text" aria-live="polite"></p></div>
+  <div class="ta-opts" hidden></div>
+</div>
 
 
 <header class="side">
@@ -191,7 +197,6 @@
     <div class="contact-foot">
       <a class="mail" href="mailto:sfsilver01@gmail.com" data-mail>sfsilver01@gmail.com</a>
       <p class="foot"><a href="tel:+821022062536">010-2206-2536</a><a href="https://www.linkedin.com/in/henry-binh" target="_blank" rel="noopener">LinkedIn</a><span>서울 <time data-tz="Asia/Seoul"></time></span><span>하노이 <time data-tz="Asia/Ho_Chi_Minh"></time></span></p>
-      <div class="made" id="made"><p>첫 화면 영상은 유료 생성 서비스나 클라우드 API 없이, 제 PC 한 대(NVIDIA RTX 5080 16GB)에서 오픈 모델만으로 직접 만들었습니다. 메모, 도시, 로봇 공장은 모두 생성한 가상의 장면입니다.</p><dl><div><dt>실행 환경</dt><dd>ComfyUI 0.47 온프레미스, Python으로 API 자동 실행</dd></div><div><dt>장면 이미지</dt><dd>Qwen-Image 2512, Turbo LoRA</dd></div><div><dt>영상과 효과음</dt><dd>Pika H3 Flex FL2VA LoRA, MiniMax H3 FL2VA int8, Qwen3-VL 32B 텍스트 인코더</dd></div><div><dt>정지 오빗</dt><dd>MiniMax H3 360 Orbit LoRA</dd></div><div><dt>음악과 효과음</dt><dd>ACE-Step 1.5 Turbo, Stable Audio 3 Small SFX</dd></div><div><dt>편집과 인코딩</dt><dd>Python, PyAV(FFmpeg, H.264·AAC), NumPy, Pillow</dd></div></dl></div>
     </div>
   </div>
   <img class="contact-photo" src="img/portrait.webp" width="703" height="1056" alt="커피를 들고 의자에 앉은 이승현" loading="lazy">
@@ -220,5 +225,6 @@
 </dialog>
 <script src="slam.js"></script>
 <script src="main.js"></script>
+<script src="fps/robot.js" defer></script>
 </body>
 </html>
